@@ -103,12 +103,6 @@
 
 ➡️ More on [my portfolio](https://meovv.vercel.app/)
 
-## 📜 Certifications
-
-| Certificate | Score |
-|---|---|
-| IELTS | 6.5 |
-| Aptis | 163 |
 
 ## 🔥 GitHub Stats
 
